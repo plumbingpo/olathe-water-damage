@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://olatherestoration.com/sitemap.xml
